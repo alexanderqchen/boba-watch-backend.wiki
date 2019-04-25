@@ -1,3 +1,8 @@
+# Introduction
+**Note:** This API is not yet implemented
+
+This is the documentation for the Boba Watch API version 1. This api exists at https://api.boba.watch/v1.
+
 # Dashboard
 ## `GET /dashboard/:userId`
 ### Description

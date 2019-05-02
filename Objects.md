@@ -14,7 +14,6 @@
   "location": "STRING",
   "price": "INTEGER",
   "date": "DATE",
-  "userId": "INTEGER",
   "description": "STRING"
 }
 ```

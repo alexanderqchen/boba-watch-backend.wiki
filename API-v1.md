@@ -67,8 +67,11 @@ Number of Drink Objects deleted
 ### Description
 Logs user in
 ### Request
-Facebook Response Object
-
+```json
+{
+  "accessToken": "STRING"
+}
+```
 **Note:** This is the response from calling the Facebook login API
 ### Response
 ```json

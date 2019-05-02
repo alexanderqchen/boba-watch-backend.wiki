@@ -12,4 +12,4 @@ Before reading the API, you should read over the common objects that are passed 
 This api is available at https://api.boba.watch. It will soon be deprecated in favor of API v1.
 
 # [API v1](https://github.com/alexanderqchen/boba-watch-backend/wiki/API-v1)
-In order to programmatically interact with Boba Watch, check out version 1 of our API [here](https://github.com/alexanderqchen/boba-watch-backend/wiki/API-v1).
+This is the recommended version of the API to use. This api is available at https://api.boba.watch/v1 Check out the documentation [here](https://github.com/alexanderqchen/boba-watch-backend/wiki/API-v1).
